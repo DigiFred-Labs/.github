@@ -1,14 +1,7 @@
 
 <div align="center">
-
-# DigiFred Labs
-
-### BUILD. LEARN. INNOVATE.
-
-**Engineering Research & Development | STEM Education**
-
+  <img src="banner.png" alt="DigiFred Labs — Build. Learn. Innovate." width="100%">
 </div>
-
 ---
 
 ## Welcome to DigiFred Labs
