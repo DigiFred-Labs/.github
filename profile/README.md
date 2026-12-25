@@ -1,7 +1,18 @@
 
 <div align="center">
-  <img src="banner.png" alt="DigiFred Labs — Build. Learn. Innovate." width="100%">
+  <img src="banner.png" 
+       alt="DigiFred Labs — Build. Learn. Innovate." 
+       width="100%">
+
+  <p>
+    <a href="https://digifredlabs.com"><strong>Website</strong></a>
+    &nbsp; | &nbsp;
+    <a href="https://www.youtube.com/@DigiFred-Labs"><strong>YouTube</strong></a>
+    &nbsp; | &nbsp;
+    <a href="https://github.com/orgs/DigiFred-Labs/repositories"><strong>Repositories</strong></a>
+  </p>
 </div>
+
 ---
 
 ## Welcome to DigiFred Labs
@@ -50,7 +61,9 @@ DigiFred Labs develops educational videos, technical guides, experiments, and en
 
 ## Connect With Us
 
-- Website: [DigiFredLabs.com](https://digifredlabs.com)
+- [Official Website](https://digifredlabs.com)
+- [YouTube Channel](https://www.youtube.com/@DigiFred-Labs)
+- [Engineering Resources](https://github.com/orgs/DigiFred-Labs/repositories)
 
 ---
 
